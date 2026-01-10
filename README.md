@@ -1,10 +1,10 @@
-# 🎯 Objectif du projet – Churn API (MLOps Lab)
+# Objectif du projet – Churn API (MLOps Lab)
 
 L’objectif de ce lab est de **mettre en production un modèle de Machine Learning de prédiction du churn client** sous la forme d’une **API REST** conteneurisée avec **Docker**, en appliquant les bonnes pratiques MLOps.
 
 ---
 
-## 🧠 Objectifs pédagogiques
+##  Objectifs pédagogiques
 
 Ce projet vise à permettre à l’étudiant de :
 
@@ -17,7 +17,7 @@ Ce projet vise à permettre à l’étudiant de :
 
 ---
 
-## ⚙️ Objectifs techniques
+##  Objectifs techniques
 
 - Charger un modèle de churn entraîné avec **scikit-learn**
 - Exposer deux endpoints REST :
@@ -29,7 +29,7 @@ Ce projet vise à permettre à l’étudiant de :
 
 ---
 
-## 📦 Stack technologique
+##  Stack technologique
 
 - **Python 3.10**
 - **FastAPI**
@@ -40,7 +40,7 @@ Ce projet vise à permettre à l’étudiant de :
 
 ---
 
-## ✅ Résultat attendu
+##  Résultat attendu
 
 À la fin du lab :
 
@@ -51,7 +51,7 @@ Ce projet vise à permettre à l’étudiant de :
 
 ---
 
-## 🚀 Approche MLOps
+##  Approche MLOps
 
 Ce lab illustre une approche MLOps simple mais réaliste :
 - Séparation entraînement / inférence
