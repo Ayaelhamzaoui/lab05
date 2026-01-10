@@ -59,6 +59,4 @@ Ce lab illustre une approche MLOps simple mais réaliste :
 - Déploiement reproductible
 - Observabilité via logs et endpoint `/health`
 
----
 
-📌 **Ce projet constitue une base solide pour des pipelines MLOps plus avancés (CI/CD, monitoring, retraining, etc.)**
